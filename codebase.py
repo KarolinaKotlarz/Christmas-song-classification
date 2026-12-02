@@ -19,7 +19,7 @@ if __name__ == '__main__':
     print(christmas_song_data.items())
 
     print ('We get all bags of words for the words NOT tagged with christmas')
-    sql = "SELECT track_id, word, count FROM other.lyrics WHERE track_id IN (SELECT tids.tid FROM tid_tag, tids, tags WHERE tids.ROWID=tid_tag.tid AND tid_tag.tag=tags.ROWID AND tags.tag<>'christmas')"
+    sql = "SELECT track_id, word, count FROM other.lyrics WHERE track_id NOT IN (SELECT tids.tid FROM tid_tag, tids, tags WHERE tids.ROWID=tid_tag.tid AND tid_tag.tag=tags.ROWID AND tags.tag='christmas')"
     res = conn.execute(sql)
     data = res.fetchall()
     other_song_data = {}

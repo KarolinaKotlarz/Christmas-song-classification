@@ -1,0 +1,6 @@
+model,setting,precision,recall,F1,avg_precision,ROC_AUC,accuracy,val_avg_precision,threshold
+Baseline (always not Christmas),—,0.0,0.0,0.0,0.139,0.5,0.861,,
+k-NN,k=31,0.165,0.779,0.272,0.243,0.608,0.42,0.226,0.127
+Decision tree,depth=5,0.19,0.628,0.292,0.188,0.605,0.575,0.209,0.376
+Logistic regression,C=1,0.153,0.767,0.256,0.231,0.609,0.378,0.215,0.361
+Random forest,leaf=3,0.178,0.674,0.282,0.275,0.652,0.522,0.242,0.197

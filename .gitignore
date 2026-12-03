@@ -1,0 +1,10 @@
+# Downloaded data (large, and covers/audio are not ours to share)
+data/
+*.db
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+.DS_Store

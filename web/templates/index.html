@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas Song Classifier</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Christmas Song Classifier</h1>
+  <p>Add lyrics, an album cover, an audio file, or any combination.</p>
+
+  <form id="form">
+    <div class="inputs">
+      <fieldset>
+        <legend>Lyrics</legend>
+        <textarea name="lyrics"></textarea>
+      </fieldset>
+      <fieldset>
+        <legend>Album cover</legend>
+        <input type="file" name="cover" id="cover" accept="image/*">
+        <img id="cover-preview" alt="" hidden>
+      </fieldset>
+      <fieldset>
+        <legend>Audio</legend>
+        <input type="file" name="audio" id="audio" accept="audio/*">
+        <audio id="audio-preview" controls hidden></audio>
+      </fieldset>
+    </div>
+    <button type="submit" id="go">Classify</button>
+    <button type="reset">Clear</button>
+    <span id="status" class="error"></span>
+  </form>
+
+  <div id="result" hidden>
+    <h2 id="verdict"></h2>
+    <div id="rows"></div>
+    <p class="details">The line on each bar is that model's threshold. The verdict weighs the inputs by how reliable each one was on held-out songs.</p>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

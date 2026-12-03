@@ -1,0 +1,8 @@
+inputs,n_inputs,precision,recall,F1,avg_precision
+lyrics,1,0.95,0.475,0.633,0.735
+cover,1,0.17,0.662,0.271,0.253
+audio,1,0.228,0.538,0.32,0.235
+lyrics + cover,2,0.839,0.588,0.691,0.736
+lyrics + audio,2,0.698,0.55,0.615,0.717
+cover + audio,2,0.265,0.388,0.315,0.263
+lyrics + cover + audio,3,0.698,0.55,0.615,0.712

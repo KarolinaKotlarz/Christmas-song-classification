@@ -1,0 +1,13 @@
+flask
+scikit-learn
+pandas
+numpy
+scipy
+nltk
+joblib
+matplotlib
+requests
+pillow
+librosa
+soundfile
+jupyter
